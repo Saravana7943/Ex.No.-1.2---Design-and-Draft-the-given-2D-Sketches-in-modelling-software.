@@ -25,7 +25,10 @@
 
 <img width="1080" height="693" alt="Screenshot 2026-11-30 161052" src="https://github.com/user-attachments/assets/b3678048-ee75-4c1f-b50f-56eadc6d9711" />
 
-<img width="1030" height="724" alt="Screenshot 2026-11-30 161236" src="https://github.com/user-attachments/assets/51262b85-d298-4c0c-aa54-7d25401719b7" />
+
+
+<img width="1020" height="717" alt="Screenshot 2026-11-30 161915" src="https://github.com/user-attachments/assets/693e2976-bed2-4511-8002-1ff78163bab9" />
+
 
  
  ## RESULT
